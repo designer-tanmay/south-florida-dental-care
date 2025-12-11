@@ -1,0 +1,7 @@
+{
+  "name": "South Florida Dental Care",
+  "description": "Immersive clinical story website for South Florida Dental Care featuring Dr. Leonardo Frydman. Premium dental transformation experience.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
